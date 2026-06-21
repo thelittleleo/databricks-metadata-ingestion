@@ -1,0 +1,7 @@
+booking_id,hotel_id,user_id,booking_date,price,status
+B001,H001,U001,2024-01-01,120.50,confirmed
+B002,H002,U002,2024-01-01,89.00,confirmed
+B003,H001,U003,2024-01-01,-5.00,confirmed
+B004,H003,U004,2024-01-01,200.00,unknown
+B005,,U005,2024-01-01,150.00,pending
+B006,H002,U006,2024-01-01,75.25,cancelled

@@ -1,0 +1,22 @@
+# Generated lakehouse output (Delta tables)
+lakehouse/
+
+# Spark / Delta local artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Private career-planning brief — do NOT publish
+KICKOFF.md

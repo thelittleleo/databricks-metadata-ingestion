@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "source_name": "bookings",
+      "source_path": "data/landing/bookings/",
+      "format": "csv",
+      "options": { "header": "true", "inferSchema": "true" },
+      "load_type": "incremental",
+      "merge_keys": ["booking_id"],
+      "partition_by": ["booking_date"],
+      "dq_rules": {
+        "not_null": ["booking_id", "hotel_id", "price"],
+        "positive": ["price"],
+        "allowed_values": { "status": ["confirmed", "cancelled", "pending"] }
+      }
+    },
+    {
+      "source_name": "hotels",
+      "source_path": "data/landing/hotels/",
+      "format": "json",
+      "options": { "multiLine": "true" },
+      "load_type": "full",
+      "merge_keys": ["hotel_id"],
+      "partition_by": [],
+      "dq_rules": {
+        "not_null": ["hotel_id", "country"]
+      }
+    }
+  ]
+}

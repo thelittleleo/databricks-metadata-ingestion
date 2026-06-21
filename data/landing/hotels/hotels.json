@@ -1,0 +1,5 @@
+[
+  { "hotel_id": "H001", "name": "Sea View Resort", "country": "Thailand", "city": "Phuket", "star_rating": 4 },
+  { "hotel_id": "H002", "name": "City Central Hotel", "country": "Thailand", "city": "Bangkok", "star_rating": 3 },
+  { "hotel_id": "H003", "name": "Mountain Lodge", "country": "Nepal", "city": "Pokhara", "star_rating": 5 }
+]
